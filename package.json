@@ -21,14 +21,8 @@
   },
   "homepage": "https://github.com/mariebmo-challenges/advent-of-code-2026#readme",
   "devDependencies": {
-    "@types/node": "^26.6.11",
-    "eslint-config-prettier": "^10.1.9",
-    "eslint-plugin-prettier": "^5.5.7",
-    "prettier": "3.10.1",
-    "ts-node": "^10.9.2",
-    "typescript": "^7.0.2"
-  },
-  "dependencies": {
-    "jest": "^30.5.2"
+    "@types/jest": "^30.0.0",
+    "ts-jest": "^29.4.15",
+    "typescript": "^6.0.3"
   }
 }
