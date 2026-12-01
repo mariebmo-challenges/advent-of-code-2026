@@ -1,0 +1,34 @@
+{
+  "name": "advent-of-code-2026",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc --build",
+    "serve": "ts-node ./src",
+    "start": "node ./dist"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mariebmo-challenges/advent-of-code-2026.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mariebmo-challenges/advent-of-code-2026/issues"
+  },
+  "homepage": "https://github.com/mariebmo-challenges/advent-of-code-2026#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "eslint-config-prettier": "^10.1.9",
+    "eslint-plugin-prettier": "^5.5.7",
+    "prettier": "3.10.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "jest": "^30.5.2"
+  }
+}
