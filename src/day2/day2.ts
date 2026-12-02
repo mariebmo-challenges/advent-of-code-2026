@@ -53,6 +53,7 @@ export function B(input: string | undefined = undefined) {
     v: 6,
   };
 
+  //should sort r -> v -> b -> g -> y -> o
   const sortedArr = sortCharacters(charArr, "rvbgyo");
 
   let prevChar = "r";
@@ -79,13 +80,15 @@ export function B(input: string | undefined = undefined) {
   }
 
   return amountOfSteps;
-  //should sort r -> v -> b -> g -> y -> o
 }
 
 function sortCharacters(chars: string[], order: string): string[] {
   const rank = new Map<string, number>();
   for (let i = 0; i < order.length; i++) {
-    rank.set(order[i], i);
+    const orderChar = order[i];
+    if (orderChar) {
+      rank.set(orderChar, i);
+    }
   }
 
   return [...chars].sort((a, b) => {

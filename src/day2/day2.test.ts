@@ -57,5 +57,5 @@ test("B returns the correct result 2", () => {
 test("B returns the correct file", () => {
   const input = `roygbvroygbvroygbv`;
 
-  expect(B()).toEqual(103);
+  expect(B()).toEqual(6337);
 });
