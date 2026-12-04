@@ -50,3 +50,11 @@ function hasSquares(
 export function B(input: string | undefined = undefined): number {
   return 0;
 }
+
+function hasSquaresWithRotate(
+  matrix: string[][],
+  fromRow: number,
+  fromColumn: number,
+): number {
+  return 0;
+}
